@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheet.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="page-con">
+
+        <div class="page-content-con">
+
+            <div class="canvas-con">
+
+                <canvas id="canvas-element"> </canvas>
+
+
+
+
+            </div>
+
+
+            <div class="user-panel-bottom-con">
+
+                <div class="user-panel-color-select-con">
+
+                    <div id="red-select" class="color-select-element"></div>
+                    <div id="blue-select" class="color-select-element"></div>
+                    <div id="yellow-select" class="color-select-element"></div>
+
+                </div>
+
+
+            </div>
+
+
+
+
+        </div>
+
+</body>
+
+<script>
+    let red_select_element = document.getElementById("red-select")
+    let selected_color = null
+    red_select_element.addEventListener("click", function () {
+
+        
+        selected_color = "red"
+        console.log("you chose the color " + selected_color)
+        red_select_element.style.border = "5px solid white";
+
+        yellow_select_element.style.border = "";
+        blue_select_element.style.border = "";
+
+    });
+
+    let blue_select_element = document.getElementById("blue-select")
+    blue_select_element.addEventListener("click", function () {
+
+    
+        selected_color = "blue"
+        console.log("you chose the color " + selected_color)
+        blue_select_element.style.border = "5px solid white";
+
+        yellow_select_element.style.border = "";
+        red_select_element.style.border = "";
+
+    });
+
+    let yellow_select_element = document.getElementById("yellow-select")
+    yellow_select_element.addEventListener("click", function () {
+
+        selected_color = "yellow"
+        console.log("you chose the color " + selected_color)
+        yellow_select_element.style.border = "5px solid white";
+
+        blue_select_element.style.border = "";
+        red_select_element.style.border = "";
+        
+
+    });
+
+
+
+    //add evenht listners for the 3 color selects 
+    //once clikcked that cololr will be selected and highlighted with a white border
+    //the user can now draw with that color
+
+
+</script>
+
+</html>
