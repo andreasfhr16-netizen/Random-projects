@@ -1,0 +1,24 @@
+:root{
+--background-color:rgb(97, 22, 218);
+
+
+
+
+}
+
+body{
+margin:0;
+padding:0;
+
+
+}
+
+.page-con{
+display:flex;
+width:100vw;
+height:100vh;
+background:var(--background-color);
+
+
+
+}
